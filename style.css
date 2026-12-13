@@ -513,6 +513,12 @@ mark {
   font-style: normal;
   color: var(--td-fg-3);
 }
+.td-sp-note {
+  margin: 0.1rem 0 0.2rem 2.6rem;
+  font-size: 0.78rem;
+  color: var(--td-fg-3);
+  font-style: italic;
+}
 .td-ex-mark {
   color: var(--td-exotic);
   font-weight: 700;

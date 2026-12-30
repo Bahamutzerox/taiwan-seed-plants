@@ -681,6 +681,7 @@ group_cn,group_lat,family_cn,family_lat,genus_cn,genus_lat,species_cn,species_la
 被子植物,Angiosperm,蘭科,Orchidaceae,鳥巢蘭屬,Neottia,聖陵雙葉蘭,Neottia shenlengiana,T.C.Hsu,False,
 被子植物,Angiosperm,蘭科,Orchidaceae,鳥巢蘭屬,Neottia,三角雙葉蘭,Neottia suzukii,(Masam.) Szlach.,False,
 被子植物,Angiosperm,蘭科,Orchidaceae,鳥巢蘭屬,Neottia,大山雙葉蘭,Neottia taizanensis,(Fukuy.) Szlach.,False,
+被子植物,Angiosperm,蘭科,Orchidaceae,鳥巢蘭屬,Neottia,羅氏雙葉蘭,Neottia trigona,T.P.Lin & Y.I.Lee,False,
 被子植物,Angiosperm,蘭科,Orchidaceae,鳥巢蘭屬,Neottia,大花雙葉蘭,Neottia wardii,(Rolfe) Szlach.,False,
 被子植物,Angiosperm,蘭科,Orchidaceae,雲葉蘭屬,Nephelaphyllum,雲葉蘭,Nephelaphyllum tenuiflorum,Blume,False,
 被子植物,Angiosperm,蘭科,Orchidaceae,脈葉蘭屬,Nervilia,阿里山脈葉蘭,Nervilia alishanensis,"T.C.Hsu, S.W.Chung & C.M.Kuo",False,
@@ -688,7 +689,7 @@ group_cn,group_lat,family_cn,family_lat,genus_cn,genus_lat,species_cn,species_la
 被子植物,Angiosperm,蘭科,Orchidaceae,脈葉蘭屬,Nervilia,四重溪脈葉蘭,Nervilia crociformis,(Zoll. & Moritzi) Seidenf.,False,
 被子植物,Angiosperm,蘭科,Orchidaceae,脈葉蘭屬,Nervilia,古氏脈葉蘭,Nervilia cumberlegei,Seidenf. & Smitinand,False,
 被子植物,Angiosperm,蘭科,Orchidaceae,脈葉蘭屬,Nervilia,鐮唇脈葉蘭,Nervilia hungii,T.C.Hsu,False,
-被子植物,Angiosperm,蘭科,Orchidaceae,脈葉蘭屬,Nervilia,全唇脈葉蘭,Nervilia integrilabia,T.C.Hsu,False,中文名稱由學名翻譯而來，原始文獻未提供
+被子植物,Angiosperm,蘭科,Orchidaceae,脈葉蘭屬,Nervilia,全唇脈葉蘭,Nervilia integrilabia,T.C.Hsu,False,※中文名稱由學名翻譯而來，原始文獻未提供
 被子植物,Angiosperm,蘭科,Orchidaceae,脈葉蘭屬,Nervilia,蘭嶼脈葉蘭,Nervilia lanyuensis,S.S.Ying,False,
 被子植物,Angiosperm,蘭科,Orchidaceae,脈葉蘭屬,Nervilia,小麥脈葉蘭,Nervilia linearilabia,T.P.Lin,False,
 被子植物,Angiosperm,蘭科,Orchidaceae,脈葉蘭屬,Nervilia,紫花脈葉蘭,Nervilia plicata,(Andrews) Schltr.,False,
@@ -3656,7 +3657,7 @@ group_cn,group_lat,family_cn,family_lat,genus_cn,genus_lat,species_cn,species_la
 被子植物,Angiosperm,茜草科,Rubiaceae,擬鴨舌廣舅屬,Spermacoce,擬鴨舌癀舅,Spermacoce ocymifolia,Willd.,True,
 被子植物,Angiosperm,茜草科,Rubiaceae,擬鴨舌廣舅屬,Spermacoce,小鴨舌癀舅,Spermacoce pusilla,Wall.,True,
 被子植物,Angiosperm,茜草科,Rubiaceae,擬鴨舌廣舅屬,Spermacoce,光葉鴨舌癀舅,Spermacoce remota,Lam.,True,
-被子植物,Angiosperm,茜草科,Rubiaceae,擬鴨舌廣舅屬,Spermacoce,長葉鴨舌癀舅,Spermacoce verticillata,L.,False,
+被子植物,Angiosperm,茜草科,Rubiaceae,擬鴨舌廣舅屬,Spermacoce,長葉鴨舌癀舅,Spermacoce verticillata,L.,True,
 被子植物,Angiosperm,茜草科,Rubiaceae,玉心花屬,Tarenna,薄葉玉心花,Tarenna gracilipes,(Hayata) Ohwi,False,
 被子植物,Angiosperm,茜草科,Rubiaceae,玉心花屬,Tarenna,錫蘭玉心花,Tarenna zeylanica,Gaertn.,False,
 被子植物,Angiosperm,茜草科,Rubiaceae,纖花草屬,Theligonum,台灣纖花草,Theligonum formosanum,(Ohwi) Ohwi & Liu in H.L. Li,False,

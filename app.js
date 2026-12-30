@@ -555,7 +555,7 @@ function render() {
     </span>
   </div>
   ${refsHtml}
-  ${sp.notes ? `<p class="td-sp-note">${escHtml(sp.notes)}</p>` : ''}
+  ${sp.notes.startsWith('※') ? `<p class="td-sp-note">${escHtml(sp.notes)}</p>` : ''}
 </li>`;
         }
 

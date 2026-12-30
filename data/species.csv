@@ -323,7 +323,7 @@ group_cn,group_lat,family_cn,family_lat,genus_cn,genus_lat,species_cn,species_la
 被子植物,Angiosperm,露兜樹科,Pandanaceae,露兜樹屬,Pandanus,露兜樹,Pandanus odorifer,(Forssk.) Kuntze,False,
 被子植物,Angiosperm,黑葯花科,Melanthiaceae,胡麻花屬,Helonias,臺灣胡麻花,Helonias umbellata,(Baker) N. Tanaka,False,
 被子植物,Angiosperm,黑葯花科,Melanthiaceae,七葉一枝花屬,Paris,短瓣球葯隔七葉一枝花,Paris fargesii var. brevipetalata,(T.C.Huang & K.C.Yang) T.C.Huang & K.C.Yang,False,
-被子植物,Angiosperm,黑葯花科,Melanthiaceae,七葉一枝花屬,Paris,七葉一枝花,Paris polyphylla var. polyphylla,Sm.,False,華七葉一枝花
+被子植物,Angiosperm,黑葯花科,Melanthiaceae,七葉一枝花屬,Paris,七葉一枝花,Paris polyphylla var. polyphylla,Sm.,False,
 被子植物,Angiosperm,黑葯花科,Melanthiaceae,七葉一枝花屬,Paris,狹葉七葉一枝花,Paris polyphylla var. stenophylla,Franch.,False,
 被子植物,Angiosperm,黑葯花科,Melanthiaceae,七葉一枝花屬,Paris,臺東七葉一枝花,Paris polyphylla var. taitungensis,(S.S.Ying) S.S.Ying,False,
 被子植物,Angiosperm,黑葯花科,Melanthiaceae,延齡草屬,Trillium,延齡草,Trillium tschonoskii,Maxim.,False,
@@ -1940,7 +1940,7 @@ group_cn,group_lat,family_cn,family_lat,genus_cn,genus_lat,species_cn,species_la
 被子植物,Angiosperm,豆科,Fabaceae,山螞蝗屬,Desmodium,多花山螞蝗,Desmodium multiflorum,DC.,False,
 被子植物,Angiosperm,豆科,Fabaceae,山螞蝗屬,Desmodium,蝦尾山螞蝗,Desmodium scorpiurus,(Sw.) Poir.,True,
 被子植物,Angiosperm,豆科,Fabaceae,山螞蝗屬,Desmodium,紫花山螞蝗,Desmodium tortuosum,DC.,True,
-被子植物,Angiosperm,豆科,Fabaceae,山螞蝗屬,Desmodium,銀葉藤 / 西班牙三葉草,Desmodium uncinatum,(Jacq.) DC.,True,西班牙三葉草
+被子植物,Angiosperm,豆科,Fabaceae,山螞蝗屬,Desmodium,銀葉藤 / 西班牙三葉草,Desmodium uncinatum,(Jacq.) DC.,True,
 被子植物,Angiosperm,豆科,Fabaceae,扁豆屬,Dolichos,三裂葉扁豆,Dolichos trilobus var. kosyunensis,(Hosok.) H.Ohashi & Tateishi,False,
 被子植物,Angiosperm,豆科,Fabaceae,山黑扁豆屬,Dumasia,苗栗野豇豆,Dumasia miaoliensis,Y.C.Liu & F.Y.Lu,False,
 被子植物,Angiosperm,豆科,Fabaceae,山黑扁豆屬,Dumasia,臺灣山黑扁豆,Dumasia villosa subsp. bicolor,(Hayata) H.Ohashi & Tateishi,False,
@@ -2426,18 +2426,18 @@ group_cn,group_lat,family_cn,family_lat,genus_cn,genus_lat,species_cn,species_la
 被子植物,Angiosperm,殼斗科,Fagaceae,栲屬,Castanopsis,烏來柯,Castanopsis uraiana,(Hayata) Kaneh. & Hatus.,False,
 被子植物,Angiosperm,殼斗科,Fagaceae,水青岡屬,Fagus,臺灣水青岡 / 台灣山毛櫸,Fagus hayatae,Palib. ex Hayata,False,
 被子植物,Angiosperm,殼斗科,Fagaceae,石櫟屬,Lithocarpus,杏葉石櫟,Lithocarpus amygdalifolius,(Skan) Hayata,False,
-被子植物,Angiosperm,殼斗科,Fagaceae,石櫟屬,Lithocarpus,短尾葉石櫟 / 短尾葉柯,Lithocarpus brevicaudatus,(Skan) Hayata,False,柳葉柯
-被子植物,Angiosperm,殼斗科,Fagaceae,石櫟屬,Lithocarpus,後大埔石櫟 / 煙斗石櫟/後大埔柯,Lithocarpus corneus,(Lour.) Rehder,False,短尾葉柯
-被子植物,Angiosperm,殼斗科,Fagaceae,石櫟屬,Lithocarpus,柳葉石櫟 / 柳葉柯,Lithocarpus dodonaeifolius,(Hayata) Hayata,False,台灣柯
-被子植物,Angiosperm,殼斗科,Fagaceae,石櫟屬,Lithocarpus,臺灣石櫟 / 台灣柯,Lithocarpus formosanus,(Skan) Hayata,False,三斗柯
-被子植物,Angiosperm,殼斗科,Fagaceae,石櫟屬,Lithocarpus,子彈石櫟 / 石櫟/柯,Lithocarpus glaber,(Thunb.) Nakai,False,煙斗石櫟/後大埔柯
-被子植物,Angiosperm,殼斗科,Fagaceae,石櫟屬,Lithocarpus,三斗石櫟 / 三斗柯,Lithocarpus hancei,(Benth.) Rehder,False,大葉柯
-被子植物,Angiosperm,殼斗科,Fagaceae,石櫟屬,Lithocarpus,大武石櫟 / 加拉段石櫟/加拉段柯,Lithocarpus harlandii,(Hance ex Walp.) Rehder,False,石櫟/柯
-被子植物,Angiosperm,殼斗科,Fagaceae,石櫟屬,Lithocarpus,大葉石櫟 / 大葉柯,Lithocarpus kawakamii,(Hayata) Hayata,False,小西氏石櫟/油葉柯
-被子植物,Angiosperm,殼斗科,Fagaceae,石櫟屬,Lithocarpus,油葉石櫟 / 小西氏石櫟/油葉柯,Lithocarpus konishii,(Hayata) Hayata,False,浸水營柯
+被子植物,Angiosperm,殼斗科,Fagaceae,石櫟屬,Lithocarpus,短尾葉石櫟 / 短尾葉柯,Lithocarpus brevicaudatus,(Skan) Hayata,False,
+被子植物,Angiosperm,殼斗科,Fagaceae,石櫟屬,Lithocarpus,後大埔石櫟 / 煙斗石櫟/後大埔柯,Lithocarpus corneus,(Lour.) Rehder,False,
+被子植物,Angiosperm,殼斗科,Fagaceae,石櫟屬,Lithocarpus,柳葉石櫟 / 柳葉柯,Lithocarpus dodonaeifolius,(Hayata) Hayata,False,
+被子植物,Angiosperm,殼斗科,Fagaceae,石櫟屬,Lithocarpus,臺灣石櫟 / 台灣柯,Lithocarpus formosanus,(Skan) Hayata,False,
+被子植物,Angiosperm,殼斗科,Fagaceae,石櫟屬,Lithocarpus,子彈石櫟 / 石櫟/柯,Lithocarpus glaber,(Thunb.) Nakai,False,
+被子植物,Angiosperm,殼斗科,Fagaceae,石櫟屬,Lithocarpus,三斗石櫟 / 三斗柯,Lithocarpus hancei,(Benth.) Rehder,False,
+被子植物,Angiosperm,殼斗科,Fagaceae,石櫟屬,Lithocarpus,大武石櫟 / 加拉段石櫟/加拉段柯,Lithocarpus harlandii,(Hance ex Walp.) Rehder,False,
+被子植物,Angiosperm,殼斗科,Fagaceae,石櫟屬,Lithocarpus,大葉石櫟 / 大葉柯,Lithocarpus kawakamii,(Hayata) Hayata,False,
+被子植物,Angiosperm,殼斗科,Fagaceae,石櫟屬,Lithocarpus,油葉石櫟 / 小西氏石櫟/油葉柯,Lithocarpus konishii,(Hayata) Hayata,False,
 被子植物,Angiosperm,殼斗科,Fagaceae,石櫟屬,Lithocarpus,鬼石櫟,Lithocarpus lepidocarpus,(Hayata) Hayata,False,
 被子植物,Angiosperm,殼斗科,Fagaceae,石櫟屬,Lithocarpus,南投石櫟,Lithocarpus nantoensis,(Hayata) Hayata,False,
-被子植物,Angiosperm,殼斗科,Fagaceae,石櫟屬,Lithocarpus,浸水營石櫟 / 浸水營柯,Lithocarpus shinsuiensis,Hayata & Kaneh.,False,森氏櫟
+被子植物,Angiosperm,殼斗科,Fagaceae,石櫟屬,Lithocarpus,浸水營石櫟 / 浸水營柯,Lithocarpus shinsuiensis,Hayata & Kaneh.,False,
 被子植物,Angiosperm,殼斗科,Fagaceae,石櫟屬,Lithocarpus,菱果石櫟,Lithocarpus synbalanos,(Hance) Chun,False,
 被子植物,Angiosperm,殼斗科,Fagaceae,石櫟屬,Lithocarpus,臺東石櫟,Lithocarpus taitoensis,(Hayata) Hayata,False,
 被子植物,Angiosperm,殼斗科,Fagaceae,櫟屬,Quercus,麻櫟,Quercus acutissima,Carruth.,True,
@@ -2515,7 +2515,7 @@ group_cn,group_lat,family_cn,family_lat,genus_cn,genus_lat,species_cn,species_la
 被子植物,Angiosperm,秋海棠科,Begoniaceae,秋海棠屬,Begonia,圓果秋海棠,Begonia longifolia,Blume,False,
 被子植物,Angiosperm,秋海棠科,Begoniaceae,秋海棠屬,Begonia,鹿谷秋海棠,Begonia lukuana,Y.C.Liu & C.H.Ou,False,
 被子植物,Angiosperm,秋海棠科,Begoniaceae,秋海棠屬,Begonia,南投秋海棠,Begonia nantoensis,M.J.Lai & N.J.Chung,False,
-被子植物,Angiosperm,秋海棠科,Begoniaceae,秋海棠屬,Begonia,裂葉秋海棠 / 巒大秋海棠,Begonia palmata,D.Don,False,短梗南蛇藤
+被子植物,Angiosperm,秋海棠科,Begoniaceae,秋海棠屬,Begonia,裂葉秋海棠 / 巒大秋海棠,Begonia palmata,D.Don,False,
 被子植物,Angiosperm,秋海棠科,Begoniaceae,秋海棠屬,Begonia,坪林秋海棠,Begonia pinglinensis,C.I Peng,False,
 被子植物,Angiosperm,秋海棠科,Begoniaceae,秋海棠屬,Begonia,岩生秋海棠,Begonia ravenii,C.I Peng & Y.K.Chen,False,
 被子植物,Angiosperm,秋海棠科,Begoniaceae,秋海棠屬,Begonia,臺灣秋海棠,Begonia taiwaniana,Hayata,False,
@@ -2541,7 +2541,7 @@ group_cn,group_lat,family_cn,family_lat,genus_cn,genus_lat,species_cn,species_la
 被子植物,Angiosperm,衛矛科,Celastraceae,衛矛屬,Euonymus,刺果衛矛,Euonymus spraguei,Hayata,False,
 被子植物,Angiosperm,衛矛科,Celastraceae,衛矛屬,Euonymus,菱葉衛矛,Euonymus tashiroi,Maxim.,False,
 被子植物,Angiosperm,衛矛科,Celastraceae,衛矛屬,Euonymus,卵葉刺果衛矛,Euonymus trichocarpus,Hayata,False,
-被子植物,Angiosperm,衛矛科,Celastraceae,美登木屬,Maytenus,北仲 / 刺裸實,Maytenus diversifolia,(Maxim.) Ding Hou,False,Elaeocarpus decipiens var. changii Y.Tang
+被子植物,Angiosperm,衛矛科,Celastraceae,美登木屬,Maytenus,北仲 / 刺裸實,Maytenus diversifolia,(Maxim.) Ding Hou,False,
 被子植物,Angiosperm,衛矛科,Celastraceae,美登木屬,Maytenus,蘭嶼裸實,Maytenus emarginata,(Willd.) Ding Hou,False,
 被子植物,Angiosperm,衛矛科,Celastraceae,假衛矛屬,Microtropis,福建賽衛矛,Microtropis fokienensis,Dunn,False,
 被子植物,Angiosperm,衛矛科,Celastraceae,假衛矛屬,Microtropis,日本賽衛矛,Microtropis japonica,(Franch. & Sav.) Hallier f.,False,
@@ -2637,7 +2637,7 @@ group_cn,group_lat,family_cn,family_lat,genus_cn,genus_lat,species_cn,species_la
 被子植物,Angiosperm,楊柳科,Salicaceae,柳屬,Salix,薄葉柳 / 褐毛柳 / 白毛柳,Salix fulvopubescens,Hayata,False,
 被子植物,Angiosperm,楊柳科,Salicaceae,柳屬,Salix,水社柳,Salix kusanoi,(Hayata) C.K. Schneid.,False,
 被子植物,Angiosperm,楊柳科,Salicaceae,柳屬,Salix,森氏柳,Salix morii,Hayata,False,
-被子植物,Angiosperm,楊柳科,Salicaceae,柳屬,Salix,關山嶺柳 / 岡本氏柳,Salix okamotoana,Koidz.,False,森氏柳
+被子植物,Angiosperm,楊柳科,Salicaceae,柳屬,Salix,關山嶺柳 / 岡本氏柳,Salix okamotoana,Koidz.,False,
 被子植物,Angiosperm,楊柳科,Salicaceae,柳屬,Salix,臺灣山柳,Salix taiwanalpina,Kimura,False,
 被子植物,Angiosperm,楊柳科,Salicaceae,柳屬,Salix,玉山柳,Salix taiwanalpina var. morrisonicola,,False,
 被子植物,Angiosperm,楊柳科,Salicaceae,柳屬,Salix,高山柳,Salix taiwanalpina var. takasagoalpina,(Koidz.) S.S.Ying,False,
@@ -2698,7 +2698,7 @@ group_cn,group_lat,family_cn,family_lat,genus_cn,genus_lat,species_cn,species_la
 被子植物,Angiosperm,大戟科,Euphorbiaceae,圓葉血桐屬,Homalanthus,圓葉血桐,Homalanthus fastuosus,(Linden) Fern.-Vill.,False,
 被子植物,Angiosperm,大戟科,Euphorbiaceae,水楊梅屬,Homonoia,水楊梅,Homonoia riparia,Lour.,False,
 被子植物,Angiosperm,大戟科,Euphorbiaceae,麻瘋樹屬,Jatropha,紅葉麻瘋樹,Jatropha gossypiifolia,L.,True,
-被子植物,Angiosperm,大戟科,Euphorbiaceae,血桐屬,Macaranga,紅肉橙蘭 / 華血桐,Macaranga sinensis,Baill. ex Müll. Arg.,False,Mallotus paniculatus var. formosanus
+被子植物,Angiosperm,大戟科,Euphorbiaceae,血桐屬,Macaranga,紅肉橙蘭 / 華血桐,Macaranga sinensis,Baill. ex Müll. Arg.,False,
 被子植物,Angiosperm,大戟科,Euphorbiaceae,血桐屬,Macaranga,血桐,Macaranga tanarius,(L.) Müll. Arg.,False,
 被子植物,Angiosperm,大戟科,Euphorbiaceae,野桐屬,Mallotus,野桐,Mallotus japonicus,(Spreng.) Müll. Arg.,False,
 被子植物,Angiosperm,大戟科,Euphorbiaceae,野桐屬,Mallotus,白匏子,Mallotus paniculatus,,False,
@@ -2712,7 +2712,7 @@ group_cn,group_lat,family_cn,family_lat,genus_cn,genus_lat,species_cn,species_la
 被子植物,Angiosperm,大戟科,Euphorbiaceae,蓖麻屬,Ricinus,蓖麻,Ricinus communis,L.,True,
 被子植物,Angiosperm,大戟科,Euphorbiaceae,烏桕屬,Sapium,烏臼,Sapium sebiferum,(L.) Roxb.,False,
 被子植物,Angiosperm,大戟科,Euphorbiaceae,桔屬,Triadica,白桕,Triadica cochinchinensis,Lour.,False,
-被子植物,Angiosperm,大戟科,Euphorbiaceae,油桐屬,Vernicia,油桐 / 三年桐,Vernicia fordii,(Hemsl.) Airy Shaw,True,Glochidion chademenosocarpum
+被子植物,Angiosperm,大戟科,Euphorbiaceae,油桐屬,Vernicia,油桐 / 三年桐,Vernicia fordii,(Hemsl.) Airy Shaw,True,
 被子植物,Angiosperm,大戟科,Euphorbiaceae,油桐屬,Vernicia,千年桐,Vernicia montana,Lour.,True,
 被子植物,Angiosperm,亞麻科,Linaceae,亞麻屬,Linum,亞麻,Linum usitatissimum,L.,True,
 被子植物,Angiosperm,葉下珠科,Phyllanthaceae,五月茶屬,Antidesma,南仁五月茶,Antidesma hiiranense,Hayata,False,
@@ -2746,8 +2746,8 @@ group_cn,group_lat,family_cn,family_lat,genus_cn,genus_lat,species_cn,species_la
 被子植物,Angiosperm,葉下珠科,Phyllanthaceae,葉下珠屬,Phyllanthus,五蕊油柑,Phyllanthus tenellus,Roxb.,True,
 被子植物,Angiosperm,葉下珠科,Phyllanthaceae,葉下珠屬,Phyllanthus,葉下珠 / 光果葉下珠,Phyllanthus urinaria,L.,False,
 被子植物,Angiosperm,葉下珠科,Phyllanthaceae,葉下珠屬,Phyllanthus,蜜甘草,Phyllanthus ussuriensis,Rupr. & Maxim.,False,
-被子植物,Angiosperm,葉下珠科,Phyllanthaceae,葉下珠屬,Phyllanthus,黃珠子草 / 細葉油柑,Phyllanthus virgatus,G.Forst.,False,桃實草
-被子植物,Angiosperm,葉下珠科,Phyllanthaceae,假葉下珠屬,Sauropus,假葉下珠 / 桃實草,Sauropus bacciformis,(L.) Airy Shaw,False,芹葉牻牛兒苗
+被子植物,Angiosperm,葉下珠科,Phyllanthaceae,葉下珠屬,Phyllanthus,黃珠子草 / 細葉油柑,Phyllanthus virgatus,G.Forst.,False,
+被子植物,Angiosperm,葉下珠科,Phyllanthaceae,假葉下珠屬,Sauropus,假葉下珠 / 桃實草,Sauropus bacciformis,(L.) Airy Shaw,False,
 被子植物,Angiosperm,牻牛兒苗科,Geraniaceae,牻牛兒苗屬,Erodium,芹葉牻牛兒苗,Erodium cicutarium,(L.) L’Hér.,True,
 被子植物,Angiosperm,牻牛兒苗科,Geraniaceae,牻牛兒苗屬,Erodium,麝香牻牛兒苗,Erodium moschatum,(L.) L’Hér.,True,
 被子植物,Angiosperm,牻牛兒苗科,Geraniaceae,老鸛草屬,Geranium,野老鸛草,Geranium carolinianum,L.,True,
@@ -2862,7 +2862,7 @@ group_cn,group_lat,family_cn,family_lat,genus_cn,genus_lat,species_cn,species_la
 被子植物,Angiosperm,旌節花科,Stachyuraceae,通條樹屬,Stachyurus,通條樹,Stachyurus himalaicus,Hook.f. & Thomson ex Benth.,False,
 被子植物,Angiosperm,十齒花科,Dipentodontaceae,核子木屬,Perrottetia,佩羅特木,Perrottetia arisanensis,Hayata,False,
 被子植物,Angiosperm,漆樹科,Anacardiaceae,山羨子屬,Buchanania,山檨子,Buchanania arborescens,(Blume) Blume,False,
-被子植物,Angiosperm,漆樹科,Anacardiaceae,芒果屬,Mangifera,檬果 / 芒果,Mangifera indica,L.,True,鹽膚木 / 羅氏鹽膚木
+被子植物,Angiosperm,漆樹科,Anacardiaceae,芒果屬,Mangifera,檬果 / 芒果,Mangifera indica,L.,True,
 被子植物,Angiosperm,漆樹科,Anacardiaceae,黃連木屬,Pistacia,黃連木,Pistacia chinensis,Bunge,False,
 被子植物,Angiosperm,漆樹科,Anacardiaceae,漆樹屬,Rhus,臺灣藤漆,Rhus ambigua,Lav. ex Dippel,False,
 被子植物,Angiosperm,漆樹科,Anacardiaceae,漆樹屬,Rhus,羅氏鹽膚木,Rhus chinensis var. roxburghiana,(DC.) Rehd.,False,
@@ -2912,7 +2912,7 @@ group_cn,group_lat,family_cn,family_lat,genus_cn,genus_lat,species_cn,species_la
 被子植物,Angiosperm,芸香科,Rutaceae,月橘屬,Murraya,千里香,Murraya elongata,A.DC. ex Hook.f.,False,
 被子植物,Angiosperm,芸香科,Rutaceae,月橘屬,Murraya,山黃皮,Murraya euchrestifolia,Hayata,False,
 被子植物,Angiosperm,芸香科,Rutaceae,月橘屬,Murraya,長果月橘,Murraya omphalocarpa,Hayata,False,
-被子植物,Angiosperm,芸香科,Rutaceae,月橘屬,Murraya,月橘 / 七里香,Murraya paniculata,(L.) Jack,False,台灣樹蘭
+被子植物,Angiosperm,芸香科,Rutaceae,月橘屬,Murraya,月橘 / 七里香,Murraya paniculata,(L.) Jack,False,
 被子植物,Angiosperm,芸香科,Rutaceae,臺灣黃蘗屬,Phellodendron,臺灣黃蘗,Phellodendron amurense var. wilsonii,,False,
 被子植物,Angiosperm,芸香科,Rutaceae,烏柑屬,Severinia,烏柑仔,Severinia buxifolia,(Poir.) Ten.,False,
 被子植物,Angiosperm,芸香科,Rutaceae,茵芋屬,Skimmia,阿里山茵芋,Skimmia arisanensis,Hayata,False,
@@ -2938,7 +2938,7 @@ group_cn,group_lat,family_cn,family_lat,genus_cn,genus_lat,species_cn,species_la
 被子植物,Angiosperm,苦木科,Simaroubaceae,苦樹屬,Picrasma,苦樹,Picrasma quassioides,(D. Don) Benn.,False,
 被子植物,Angiosperm,楝科,Meliaceae,樹蘭屬,Aglaia,蘭嶼樹蘭,Aglaia chittagonga,Miq.,False,
 被子植物,Angiosperm,楝科,Meliaceae,樹蘭屬,Aglaia,大葉樹蘭,Aglaia elliptifolia,Merr.,False,
-被子植物,Angiosperm,楝科,Meliaceae,樹蘭屬,Aglaia,紅柴 / 台灣樹蘭,Aglaia formosana,(Hayata) Hayata,False,苦楝
+被子植物,Angiosperm,楝科,Meliaceae,樹蘭屬,Aglaia,紅柴 / 台灣樹蘭,Aglaia formosana,(Hayata) Hayata,False,
 被子植物,Angiosperm,楝科,Meliaceae,樹蘭屬,Aglaia,樹蘭,Aglaia odorata,Lour.,True,
 被子植物,Angiosperm,楝科,Meliaceae,山楝屬,Aphanamixis,穗花樹蘭,Aphanamixis polystachya,(Wall.) R. Parker,False,
 被子植物,Angiosperm,楝科,Meliaceae,擬檻木屬,Chisocheton,蘭嶼擬樫木,Chisocheton patens,Blume,False,
@@ -2946,9 +2946,9 @@ group_cn,group_lat,family_cn,family_lat,genus_cn,genus_lat,species_cn,species_la
 被子植物,Angiosperm,楝科,Meliaceae,椌木屬,Dysoxylum,蘭嶼椌木,Dysoxylum cumingianum,C.DC.,False,
 被子植物,Angiosperm,楝科,Meliaceae,椌木屬,Dysoxylum,紅果椌木,Dysoxylum hongkongense,(Tutcher) Merr.,False,
 被子植物,Angiosperm,楝科,Meliaceae,椌木屬,Dysoxylum,大花樫木,Dysoxylum parasiticum,(Osbeck) Kosterm.,False,
-被子植物,Angiosperm,楝科,Meliaceae,楝屬,Melia,楝 / 苦楝,Melia azedarach,L.,False,小葉桃花心木
+被子植物,Angiosperm,楝科,Meliaceae,楝屬,Melia,楝 / 苦楝,Melia azedarach,L.,False,
 被子植物,Angiosperm,楝科,Meliaceae,桃花心木屬,Swietenia,大葉桃花心木,Swietenia macrophylla,King,True,
-被子植物,Angiosperm,楝科,Meliaceae,桃花心木屬,Swietenia,桃花心木 / 小葉桃花心木,Swietenia mahagoni,(L.) Jacq.,True,茼麻葉捕魚木
+被子植物,Angiosperm,楝科,Meliaceae,桃花心木屬,Swietenia,桃花心木 / 小葉桃花心木,Swietenia mahagoni,(L.) Jacq.,True,
 被子植物,Angiosperm,楝科,Meliaceae,香椿屬,Toona,香椿,Toona sinensis,(A. Juss.) M. Roem.,True,
 被子植物,Angiosperm,文定果科,Muntingiaceae,西印度櫻桃屬,Muntingia,西印度櫻桃,Muntingia calabura,L.,True,
 被子植物,Angiosperm,錦葵科,Malvaceae,秋葵屬,Abelmoschus,黃秋葵,Abelmoschus esculentus,(L.) Moench,True,
@@ -3031,7 +3031,7 @@ group_cn,group_lat,family_cn,family_lat,genus_cn,genus_lat,species_cn,species_la
 被子植物,Angiosperm,瑞香科,Thymelaeaceae,矮瑞香屬,Stellera,矮瑞香,Stellera formosana,"(Hayata) Li, 1963",False,
 被子植物,Angiosperm,瑞香科,Thymelaeaceae,蕘花屬,Wikstroemia,南嶺蕘花,Wikstroemia indica,(L.) C.A. Mey.,False,
 被子植物,Angiosperm,瑞香科,Thymelaeaceae,蕘花屬,Wikstroemia,披針葉蕘花,Wikstroemia lanceolata,Merr.,False,
-被子植物,Angiosperm,瑞香科,Thymelaeaceae,蕘花屬,Wikstroemia,紅蕘花 / 烏來蕘花,Wikstroemia mononectaria,Hayata,False,Armeria maritima
+被子植物,Angiosperm,瑞香科,Thymelaeaceae,蕘花屬,Wikstroemia,紅蕘花 / 烏來蕘花,Wikstroemia mononectaria,Hayata,False,
 被子植物,Angiosperm,瑞香科,Thymelaeaceae,蕘花屬,Wikstroemia,倒卵葉蕘花,Wikstroemia retusa,A.Gray,False,
 被子植物,Angiosperm,瑞香科,Thymelaeaceae,蕘花屬,Wikstroemia,臺灣蕘花,Wikstroemia taiwanensis,C.E.Chang,False,
 被子植物,Angiosperm,疊珠樹科,Akaniaceae,鐘萼木屬,Bretschneidera,鐘萼木,Bretschneidera sinensis,Hemsl.,False,
@@ -3118,7 +3118,7 @@ group_cn,group_lat,family_cn,family_lat,genus_cn,genus_lat,species_cn,species_la
 被子植物,Angiosperm,桑寄生科,Loranthaceae,鈍果桑寄生屬,Taxillus,蓮華池桑寄生,Taxillus tsaii,S.T. Chiu,False,
 被子植物,Angiosperm,瓣鱗花科,Frankeniaceae,檉柳屬,Tamarix,無葉檉柳,Tamarix aphylla,(L.) H. Karst.,True,
 被子植物,Angiosperm,藍雪科,Plumbaginaceae,海石竹屬,Armeria,海石竹,Armeria maritima,(Mill.) Willd.,True,
-被子植物,Angiosperm,藍雪科,Plumbaginaceae,石蓯蓉屬,Limonium,石蓯蓉 / 黃花磯松,Limonium sinense,(Girard) Kuntze,False,Fallopia convolvulus
+被子植物,Angiosperm,藍雪科,Plumbaginaceae,石蓯蓉屬,Limonium,石蓯蓉 / 黃花磯松,Limonium sinense,(Girard) Kuntze,False,
 被子植物,Angiosperm,藍雪科,Plumbaginaceae,石蓯蓉屬,Limonium,烏芙蓉,Limonium wrightii,(Hance) Kuntze,False,
 被子植物,Angiosperm,藍雪科,Plumbaginaceae,烏面馬屬,Plumbago,烏面馬,Plumbago zeylanica,L.,True,
 被子植物,Angiosperm,蓼科,Polygonaceae,珊瑚藤屬,Antigonon,珊瑚藤,Antigonon leptopus,Hook. & Arn.,True,
@@ -3180,7 +3180,7 @@ group_cn,group_lat,family_cn,family_lat,genus_cn,genus_lat,species_cn,species_la
 被子植物,Angiosperm,蓼科,Polygonaceae,酸模屬,Rumex,小羊蹄,Rumex nipponicus,Franch. & Sav.,False,
 被子植物,Angiosperm,蓼科,Polygonaceae,酸模屬,Rumex,大羊蹄,Rumex obtusifolius,L.,True,
 被子植物,Angiosperm,蓼科,Polygonaceae,酸模屬,Rumex,長刺酸模,Rumex trisetifer,Stokes,False,
-被子植物,Angiosperm,茅膏菜科,Droseraceae,茅膏菜屬,Drosera,金錢草 / 寬葉毛氈苔,Drosera burmannii,Vahl,False,Deutzia hayatae
+被子植物,Angiosperm,茅膏菜科,Droseraceae,茅膏菜屬,Drosera,金錢草 / 寬葉毛氈苔,Drosera burmannii,Vahl,False,
 被子植物,Angiosperm,茅膏菜科,Droseraceae,茅膏菜屬,Drosera,長葉茅膏菜,Drosera indica,L.,False,
 被子植物,Angiosperm,茅膏菜科,Droseraceae,茅膏菜屬,Drosera,茅膏菜,Drosera peltata,Thunb.,False,
 被子植物,Angiosperm,茅膏菜科,Droseraceae,茅膏菜屬,Drosera,小毛氈苔,Drosera spatulata,Labill.,False,
@@ -3258,7 +3258,7 @@ group_cn,group_lat,family_cn,family_lat,genus_cn,genus_lat,species_cn,species_la
 被子植物,Angiosperm,莧科,Amaranthaceae,藜屬,Chenopodium,變葉藜,Chenopodium acuminatum subsp. virgatum,,False,
 被子植物,Angiosperm,莧科,Amaranthaceae,藜屬,Chenopodium,藜,Chenopodium album,L.,False,
 被子植物,Angiosperm,莧科,Amaranthaceae,藜屬,Chenopodium,臭杏,Chenopodium ambrosioides,L.,False,
-被子植物,Angiosperm,莧科,Amaranthaceae,藜屬,Chenopodium,臺灣藜 / 紅藜,Chenopodium formosanum,Koidz.,False,Hydrangea moellendorffii
+被子植物,Angiosperm,莧科,Amaranthaceae,藜屬,Chenopodium,臺灣藜 / 紅藜,Chenopodium formosanum,Koidz.,False,
 被子植物,Angiosperm,莧科,Amaranthaceae,藜屬,Chenopodium,灰綠藜,Chenopodium glaucum,L.,False,
 被子植物,Angiosperm,莧科,Amaranthaceae,藜屬,Chenopodium,薄葉藜,Chenopodium hybridum,L.,False,
 被子植物,Angiosperm,莧科,Amaranthaceae,藜屬,Chenopodium,小葉藜,Chenopodium serotinum,L.,False,
@@ -3530,7 +3530,8 @@ group_cn,group_lat,family_cn,family_lat,genus_cn,genus_lat,species_cn,species_la
 被子植物,Angiosperm,杜鵑花科,Ericaceae,杜鵑屬,Rhododendron,台灣高山杜鵑,Rhododendron rubropillosum var. taiwanalpinum,"(Ohwi) S.Y. Lu, Y.P. Yang & Y.H. Tseng",False,
 被子植物,Angiosperm,杜鵑花科,Ericaceae,杜鵑屬,Rhododendron,紅毛杜鵑,Rhododendron rubropilosum,Hayata,False,
 被子植物,Angiosperm,杜鵑花科,Ericaceae,杜鵑屬,Rhododendron,紅星杜鵑,Rhododendron rubropunctatum,Hayata,False,
-被子植物,Angiosperm,杜鵑花科,Ericaceae,杜鵑屬,Rhododendron,唐杜鵑,Rhododendron simsii,Planch.,False,被子植物,Angiosperm,杜鵑花科,Ericaceae,越橘屬,Vaccinium,米飯花,Vaccinium bracteatum,Thunb.,False,
+被子植物,Angiosperm,杜鵑花科,Ericaceae,杜鵑屬,Rhododendron,唐杜鵑,Rhododendron simsii,Planch.,False,
+被子植物,Angiosperm,杜鵑花科,Ericaceae,越橘屬,Vaccinium,米飯花,Vaccinium bracteatum,Thunb.,False,
 被子植物,Angiosperm,杜鵑花科,Ericaceae,越橘屬,Vaccinium,珍珠花,Vaccinium dunalianum,Wight & W. Theob.,False,
 被子植物,Angiosperm,杜鵑花科,Ericaceae,越橘屬,Vaccinium,凹葉越橘,Vaccinium emarginatum,Hayata,False,
 被子植物,Angiosperm,杜鵑花科,Ericaceae,越橘屬,Vaccinium,毛蕊花,Vaccinium japonicum,Alef.,False,
